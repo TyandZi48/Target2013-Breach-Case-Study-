@@ -39,4 +39,4 @@ This breach taught me several critical lessons that apply directly to SOC analys
 - Network segmentation saves companies - If payment systems had been isolated the attackers could not have moved from the HVAC vendor portal to the registers
 - Human error is the biggest vulnerability - From the phishing email that started it all to the ignored FireEye alerts, people were the weakest link at every stage
 
-This case study connects directly to my honeypot project where I deployed a deception-based security tool to detect unauthorized access attempts — the same concept Target needed more of in 2013.
+This case study connects directly to my honeypot project where I deployed a deception-based security tool to detect unauthorized access attempts the same concept Target needed more of in 2013.
